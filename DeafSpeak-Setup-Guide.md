@@ -62,7 +62,3 @@ Launch the deafspeak.apk APP, login the APP with the username and password below
 | ---- |
 | Username: A1234567B |
 | Password: 123456 |
-
-## Server Address
-
-Azure Address: http://52.148.79.173/swagger/ui/index (Public IP: 52.148.79.173)
