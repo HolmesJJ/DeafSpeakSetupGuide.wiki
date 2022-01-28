@@ -40,41 +40,28 @@ Note:
 6. Tick **Full Control**
 7. Click **Apply**
 
-
 ### Step 5: Test the system
-Try the link http://localhost/swagger/ui/index
+Try the link http://localhost
 
 ### Step 6: Set up the Azure Virtual Machines so that the IP address is public to everyone
 
 ## Build and Install APP
+* deafspeak.apk
+* cubehub.apk
+* jumpforfun.apk
 
-### Build and Install the APP on the Android device, make sure all the permissions are allowed (Some Android devices do not automatically apply for permissions)
-<br>
-<img width="300" alt="permissions" src="https://user-images.githubusercontent.com/62185825/104830168-294b6b00-58b7-11eb-9ac9-6feaff636e56.jpg">
-<img width="300" alt="permissions" src="https://user-images.githubusercontent.com/62185825/104830213-93641000-58b7-11eb-925c-72a9d9d52b7e.jpg">
-
-Note:
-* **It is impossblie to turn on the both front and back cameras on the android device at the same time**, so the **Object Detection Feature** require an **Type-C External Camera**. Once the Type-C External Camera is plugged in, the Object Detection Feature will be activated
-* **Muscle Sensor Feature** require the **Muscle Sensor Kits** created by us
+### Build and Install the APP on the Android device, make sure all the permissions are allowed
 
 ## Usage of APP
 
-Prerequisite
-* **Type-C External Camera**
-* **Muscle Sensor Kits**
-* **Microphone** (Optional)
-
 [Usage Guide](https://1drv.ms/u/s!AsRFK-pQ6j7Rh3bVLQPBfB6Qx1GA?e=QUdIGC)
 
-* Build and install the APP on two Android devices with two different accounts as shown below, then try to chat with each other
-* Eyes Calibration: Gazing at the red dots by sequential order at calibration part
-* Speech to Text: Click the microphone at the bottom (change to red color), speak, wait for a while, the APP will automatically convert speech to text (change to black color)
-* If the message is not sent successfully, try to **kill both APPs and launch them again** (Sometimes the token is not updated in time)
+Launch the deafspeak.apk APP, login the APP with the username and password below
 
-|  User 1 | User 2 |
-|  ----  | ----  |
-| Username: A1234567B  | Username: C1234567D |
-| Password: 123456  | Password: 123456 |
+| User |
+| ---- |
+| Username: A1234567B |
+| Password: 123456 |
 
 ## Server Address
 
