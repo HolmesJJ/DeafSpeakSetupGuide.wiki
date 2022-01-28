@@ -4,7 +4,7 @@ Prerequisite
 * Windows Server 2019
 * SQL Server 2016
 * Deployment Files **Publish.zip**
-* Databse Files **DeafSpeak.mdf** **DeafSpeak_log.ldf**
+* Databse Files **deafspeak.mdf** **deafspeakk_log.ldf**
 
 ### Step 1: Install IIS in Windows Server 2019
 [Installation Guide](https://www.youtube.com/watch?v=HdJo3OumrGo)
@@ -18,7 +18,7 @@ Note:
 ![Mixed Mode](https://user-images.githubusercontent.com/62185825/104738353-619c5d80-5780-11eb-9bef-3b08a355109d.png)
 
 ### Step 3: Import Database
-Attch the database files **enactus.mdf** **enactus_log.ldf** <br>
+Attch the database files **deafspeak.mdf** **deafspeak_log.ldf** <br>
 [Database Attachment Guide](https://www.youtube.com/watch?v=zUdNyw4r5Tc)
 
 If the import database unsuccessfully, can write Query Language to create database
