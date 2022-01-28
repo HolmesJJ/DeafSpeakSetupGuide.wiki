@@ -47,7 +47,7 @@ Try the link http://localhost
 
 ## Build and Install APP
 * deafspeak.apk
-* cubehub.apk
+* 3dmouth.apk
 * jumpforfun.apk
 
 ### Build and Install the APP on the Android device, make sure all the permissions are allowed
@@ -62,3 +62,7 @@ Launch the deafspeak.apk APP, login the APP with the username and password below
 | ---- |
 | Username: A1234567B |
 | Password: 123456 |
+
+## Cube-Hub
+
+### Cube-Hub requires hardware, so it is hard to setup here. If you are interested in it, you can contact us at anytime.
