@@ -64,5 +64,4 @@ Launch the deafspeak.apk APP, login the APP with the username and password below
 | Password: 123456 |
 
 ## Cube-Hub
-
-### Cube-Hub requires hardware, so it is hard to setup here. If you are interested in it, you can contact us at anytime.
+Cube-Hub requires hardware, so it is hard to setup here. If you are interested in it, you can contact us at anytime.
