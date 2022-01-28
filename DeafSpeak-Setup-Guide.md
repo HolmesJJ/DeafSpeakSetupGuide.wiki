@@ -4,7 +4,7 @@ Prerequisite
 * Windows Server 2019
 * SQL Server 2016
 * Deployment Files **Publish.zip**
-* Databse Files **deafspeak.mdf** **deafspeakk_log.ldf**
+* Databse Files **deafspeak.mdf** **deafspeak_log.ldf**
 
 ### Step 1: Install IIS in Windows Server 2019
 [Installation Guide](https://www.youtube.com/watch?v=HdJo3OumrGo)
