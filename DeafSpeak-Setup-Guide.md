@@ -54,7 +54,7 @@ Try the link http://localhost
 
 ## Usage of APP
 
-[Usage Guide](https://1drv.ms/u/s!AsRFK-pQ6j7Rh3bVLQPBfB6Qx1GA?e=QUdIGC)
+[Usage Guide](https://1drv.ms/v/s!AsRFK-pQ6j7RiApSCLGnxl5P6JF4?e=S2veuO)
 
 Launch the deafspeak.apk APP, login the APP with the username and password below
 
