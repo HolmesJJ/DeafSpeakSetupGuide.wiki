@@ -25,7 +25,7 @@ Attch the database files **deafspeak.mdf** **deafspeak_log.ldf** <br>
 Unzip **Publish.zip**
 <br>
 [Deployment Guide](https://www.youtube.com/watch?v=qDoeM2TI0Hk&t=223)
-<br>
+<br><br>
 Note:
 * Remove the **Default Web Site**
 * The **Physical path** should be the path of the **Publish** Folder
